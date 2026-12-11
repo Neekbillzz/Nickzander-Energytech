@@ -5,58 +5,58 @@
     "category": "combos",
     "badge": "Popular",
     "badgeColor": "bg-blue-100 text-blue-800",
-    "image": "https://images.unsplash.com/photo-1620038650444-245df33dc786?auto=format&fit=crop&w=600&q=80",
+    "image": "https://res.cloudinary.com/deug7yxlv/image/upload/v1796991820/photo_2026-11-09_15-35-00_qfilyf.jpg" ,
     "specs": [
       "3.5kVA Pure Sine Wave Hybrid Inverter",
-      "1x 24V 200Ah Lithium LiFePO4 Battery",
-      "4x 450W Mono Solar Panels",
+      "1x 24V 5KWh Wall-Mount Lithium-ion Battery",
+      "6x 450W Mono Solar Panels",
       "AC/DC Protection Box & Installation Accessories"
     ],
-    "price": "₦1,650,000"
+    "price": "₦2,950,000"
   },
   {
     "id": "combo-5kva",
-    "title": "5kVA Premium Power Bundle",
+    "title": "6kVA Premium Power Bundle",
     "category": "combos",
     "badge": "Best Value",
     "badgeColor": "bg-emerald-100 text-emerald-800",
-    "image": "",
+    "image": "https://res.cloudinary.com/deug7yxlv/image/upload/f_auto,q_auto/v1796992871/photo_2026-11-09_15-34-41_zhmnv0.jpg",
     "specs": [
-      "5kVA Smart Hybrid Inverter (Parallel Capable)",
-      "1x 48V 100Ah Wall-Mount Lithium Battery",
-      "6x 550W High-Efficiency Mono Panels",
-      "Complete Engineering Installation & Earthing"
+      "6kVA Smart Hybrid Inverter (Parallel Capable)",
+      "1x 48V 15KWh Lithium Battery",
+      "12x 550W High-Efficiency Mono Panels",
+      "AC/DC Protection Boxes, Digital Voltage Monitor & Neat Conduit Finishing"
     ],
-    "price": "₦2,850,000"
+    "price": "₦4,850,000"
   },
   {
     "id": "inv-5kva",
-    "title": "5kVA De eye Hybrid Inverter",
+    "title": "5kVA Deye Hybrid Inverter",
     "category": "individual",
     "badge": "Component",
     "badgeColor": "bg-slate-100 text-slate-800",
-    "image": "https://",
+    "image": "https://res.cloudinary.com/deug7yxlv/image/upload/v1796995725/Deye-5kVa-Hybrid-inverter-side-430x430_zkkl3l.jpg",
     "specs": [
       "Dual MPPT Tracker Built-in",
       "Pure Sine Wave Output",
       "Compatible with Lithium & Lead-Acid Batteries",
       "Smart LCD Display monitoring"
     ],
-    "price": "₦780,000"
+    "price": "₦1,800,000"
   },
   {
     "id": "bat-lithium",
-    "title": "48V 100Ah Lithium LiFePO4 Battery",
+    "title": " 15KWh Lithium  Battery",
     "category": "individual",
     "badge": "Storage",
     "badgeColor": "bg-slate-100 text-slate-800",
-    "image": "https://",
+    "image": "https://res.cloudinary.com/deug7yxlv/image/upload/v1796996794/images_pykygv.jpg",
     "specs": [
       "6,000+ Deep Charge Cycles Capacity",
       "Built-in Intelligent BMS Protection",
       "Wall-mountable, compact footprint",
       "5-Year Manufacturer Warranty"
     ],
-    "price": "₦1,200,000"
+    "price": "₦2,000,000"
   }
 ]
