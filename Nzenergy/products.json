@@ -5,7 +5,7 @@
     "category": "combos",
     "badge": "Popular",
     "badgeColor": "bg-blue-100 text-blue-800",
-    "image": "https://res.cloudinary.com/deug7yxlv/image/upload/v1796991820/photo_2026-11-09_15-35-00_qfilyf.jpg" ,
+    "image": "https://res.cloudinary.com/deug7yxlv/image/upload/v1796991820/photo_2026-11-09_15-35-00_qfilyf.jpg",
     "specs": [
       "3.5kVA Pure Sine Wave Hybrid Inverter",
       "1x 24V 5KWh Wall-Mount Lithium-ion Battery",
@@ -20,7 +20,7 @@
     "category": "combos",
     "badge": "Best Value",
     "badgeColor": "bg-emerald-100 text-emerald-800",
-    "image": "https://res.cloudinary.com/deug7yxlv/image/upload/f_auto,q_auto/v1796992871/photo_2026-11-09_15-34-41_zhmnv0.jpg",
+    "image": "https://res.cloudinary.com/deug7yxlv/image/upload/v1796999524/photo_2026-12-11_15-31-46_o1kfxo.jpg",
     "specs": [
       "6kVA Smart Hybrid Inverter (Parallel Capable)",
       "1x 48V 15KWh Lithium Battery",
@@ -58,5 +58,21 @@
       "5-Year Manufacturer Warranty"
     ],
     "price": "₦2,000,000"
+  },
+  {
+    "id": "solar-30kva",
+    "title": "Dual 6kVA Pure Sine Wave Hybrid Inverters",
+    "category": "combos",
+    "badge": "Heavy Duty",
+    "badgeColor": "bg-red-100 text-red-800",
+    "image": "https://res.cloudinary.com/deug7yxlv/image/upload/v1796999585/photo_2026-11-09_15-34-21_rhg3oe.jpg",
+    "specs": [
+      "Dual 6kVA Pure Sine Wave Hybrid Inverters",
+      "6x 5kWh Stackable LiFePO4 Lithium Batteries (30kWh Total)",
+      "Complete AC/DC Distribution & Surge Protection Box",
+      "Full Professional Conduit & Neat Trunking Installation",
+      "Solar Panels Integration on Request"
+    ],
+    "price": "₦12,500,000"
   }
 ]
